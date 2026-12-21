@@ -123,6 +123,14 @@ export function SiteFooter({ quickLinks }: FooterProps) {
                   </Link>
                 </li>
                 <li>
+                  <Link
+                    href="/sweden-study-guide"
+                    className="text-muted-foreground hover:text-primary transition-colors"
+                  >
+                    Sweden Study Guide
+                  </Link>
+                </li>
+                <li>
                   <span className="text-muted-foreground">Quickland</span>
                   <span className="ml-2 text-xs text-primary">Coming Soon</span>
                 </li>
